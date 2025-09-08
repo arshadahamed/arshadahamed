@@ -7,15 +7,15 @@
 
 - 🔭 I’m currently working on **Library Management System**
 
-- 🌱 I’m currently learning ** Angular, MicroServices**
+- 🌱 I’m currently learning ** Angular, Figma**
 
 - 👨‍💻 All of my projects are available at [arshadahamed.com](arshadahamed.com)
 
-- 💬 Ask me about **Vue, Laravel, C#, SQL, Asp.Net Web API,**
+- 💬 Ask me about **Vue, Laravel, C#, SQL, Asp.Net Web API, RestAPI**
 
 - 📫 How to reach me **arshadpayoneer@gmail.com**
 
-- 📄 Know about my experiences **https://arshadahamed.com**
+- 📄 Know about my experiences **https://egrow.lk**
 
 - ⚡ Fun fact **I am Mystery**
 
