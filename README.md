@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **Company Portfolio website with admin panel*
 
-- 🌱 I’m currently learning ** Angular, Figma**
+- 🌱 I’m currently learning ** Figma, Framer, GSAP, SPLINE 3D**
 
 - 👨‍💻 All of my projects are available at [arshadahamed.com](arshadahamed.com)
 
@@ -15,7 +15,7 @@
 
 - 📫 How to reach me **arshadpayoneer@gmail.com**
 
-- 📄 Know about my experiences **https://egrow.lk**
+- 📄 Know about my experiences **https://arshadahamed.com/**
 
 - ⚡ Fun fact **I am Mystery**
 
