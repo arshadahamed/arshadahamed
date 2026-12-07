@@ -5,13 +5,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arshadahamed&label=Profile%20views&color=0e75b6&style=flat" alt="arshadahamed" /> </p>
 
-- 🔭 I’m currently working on **Company Portfolio website with admin panel*
+- 🔭 I’m currently working on **SINAAM UNANI NURSING HOME WEBSITE*
 
-- 🌱 I’m currently learning ** Figma, Framer, GSAP, SPLINE 3D**
+- 🌱 I’m currently learning ** Vibe Coding, Figma, GSAP, SPLINE 3D, ThreeJs and DSUT**
 
 - 👨‍💻 All of my projects are available at [arshadahamed.com](arshadahamed.com)
 
-- 💬 Ask me about **Vue, Laravel, C#, SQL, Asp.Net Web API, RestAPI**
+- 💬 Ask me about **Vue, Laravel, C#, SQL, Asp.Net Web API, RestAPI, Data Analysis**
 
 - 📫 How to reach me **arshadpayoneer@gmail.com**
 
