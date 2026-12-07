@@ -1,36 +1,139 @@
-[![MasterHead](https://static.wixstatic.com/media/6c3893_60b02f5779ab4a239a715f41ba6a007e~mv2_d_5000_1447_s_2.gif)](https://arshadahamed.com)
-<h1 align="center">Hi 👋, I'm Arshad Ahamed</h1>
-<h3 align="center">A Passionate Full Stack Developer from Sri Lanka</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/87af9a9fec730c94fc8b08eb21fa5ef6ab7831a67ba17bf8cc76696f6e4be1ef/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f313138373833362f73637265656e73686f74732f363533393432392f70726f6772616d65722e676966">
+ <!--
+  PREMIUM GITHUB PROFILE README
+  Designed with a minimal dark aesthetic and indigo accents.
+-->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arshadahamed&label=Profile%20views&color=0e75b6&style=flat" alt="arshadahamed" /> </p>
+<div align="center">
 
-- 🔭 I’m currently working on **SINAAM UNANI NURSING HOME WEBSITE*
+<img src="https://static.wixstatic.com/media/6c3893_60b02f5779ab4a239a715f41ba6a007e~mv2_d_5000_1447_s_2.gif" width="100%" alt="Arshad Ahamed — Developer Banner" />
 
-- 🌱 I’m currently learning ** Vibe Coding, Figma, GSAP, SPLINE 3D, ThreeJs and DSUT**
+<br/>
 
-- 👨‍💻 All of my projects are available at [arshadahamed.com](arshadahamed.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Arshad+Ahamed+%F0%9F%91%8B;Full-Stack+Developer+from+Sri+Lanka;Building+Digital+Experiences;Exploring+AI%2C+Data+%26+Creative+Technology" alt="Typing SVG" />
 
-- 💬 Ask me about **Vue, Laravel, C#, SQL, Asp.Net Web API, RestAPI, Data Analysis**
+<br/>
 
-- 📫 How to reach me **arshadpayoneer@gmail.com**
+<a href="https://arshadahamed.com">
+  <img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="mailto:arshadpayoneer@gmail.com">
+  <img src="https://img.shields.io/badge/LET'S_TALK-18181B?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/arshad-ahamed-58507b101">
+  <img src="https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-- 📄 Know about my experiences **https://arshadahamed.com/**
+<img src="https://komarev.com/ghpvc/?username=arshadahamed&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" />
 
-- ⚡ Fun fact **I am Mystery**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/arshad-ahamed-58507b101" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arshad-ahamed-58507b101" height="30" width="40" /></a>
-<a href="https://www.behance.net/arshad_behance" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="arshad_behance" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<img align="right" width="36%" src="https://camo.githubusercontent.com/87af9a9fec730c94fc8b08eb21fa5ef6ab7831a67ba17bf8cc76696f6f6be1ef/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f313138373833362f73637265656e73686f74732f363533393432392f70726f6772616d65722e676966" alt="Coding Animation" />
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arshadahamed&show_icons=true&locale=en&layout=compact" alt="arshadahamed" /></p>
+### `01 / ABOUT ME`
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arshadahamed&show_icons=true&locale=en" alt="arshadahamed" /></p>
+I'm a developer who enjoys turning ideas into functional, elegant, and meaningful digital experiences.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arshadahamed&" alt="arshadahamed" /></p>
+My interests span full-stack engineering, modern interface design, automation, artificial intelligence, and data-driven solutions.
 
+- 🔭 **Currently building:** Sinaam Unani Nursing Home Website
+- 🌱 **Currently exploring:** GSAP, Three.js, Spline 3D & Vibe Coding
+- 🧠 **Interested in:** AI, Data Science & Creative Development
+- 💬 **Let's discuss:** Laravel, Vue.js, C#, SQL & REST APIs
+- 🌍 **Based in:** Sri Lanka
+- 🧩 **Philosophy:** Learn continuously. Build thoughtfully. Innovate fearlessly.
+
+<br clear="both"/>
+
+---
+
+### `02 / TECH ARSENAL`
+
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=cs,python,php,java,js,html,css&theme=dark" />
+
+<br/>
+
+**FRAMEWORKS & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=laravel,vue,react,nodejs,dotnet,django,bootstrap,tailwind&theme=dark" />
+
+<br/>
+
+**DATABASES & INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,docker,aws&theme=dark" />
+
+<br/>
+
+**AI & DATA SCIENCE**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
+
+<br/>
+
+**DESIGN & CREATIVE TECHNOLOGY**
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,threejs&theme=dark" />
+
+</div>
+
+---
+
+### `03 / GITHUB ACTIVITY`
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arshadahamed&bg_color=0d1117&color=8b5cf6&line=6366f1&point=a78bfa&area=true&hide_border=true" alt="Contribution Activity Graph" />
+
+<br/><br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arshadahamed&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=6366f1&text_color=c9d1d9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=arshadahamed&hide_border=true&background=0d1117&ring=8b5cf6&fire=6366f1&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e" />
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arshadahamed&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9" />
+
+</div>
+
+---
+
+### `04 / CONTRIBUTION SNAKE`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/arshadahamed/arshadahamed/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%" />
+
+</div>
+
+---
+
+### `05 / LET'S CONNECT`
+
+<div align="center">
+
+<a href="https://arshadahamed.com">
+  <img src="https://img.shields.io/badge/Explore_My_Work-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://www.behance.net/arshad_behance">
+  <img src="https://img.shields.io/badge/Behance-18181B?style=for-the-badge&logo=behance&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/arshad-ahamed-58507b101">
+  <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**BUILDING THE FUTURE, ONE LINE AT A TIME.**
+
+<sub>Designed with curiosity · Crafted with code · Powered by creativity</sub>
+
+</div>
